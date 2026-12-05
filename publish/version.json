@@ -1,14 +1,18 @@
 {
   "schemaVersion": 1,
-  "version": "1.5.0",
-  "desc": "本次更新内容\n\n1. 优化了推荐算法\n2. 加入了手机和平板的横屏显示\n3. 加入本地音乐功能\n4. 加入了 MV 板块\n\n更改：音乐下载查看放到了本地音乐页右上角\n\n直接覆盖安装即可，数据全部保留，不要卸载旧版。\n建议使用浏览器更新，如遇失败可多次重试",
+  "version": "1.5.1",
+  "desc": "本次更新内容\n\n1. 优化了推荐算法\n2. 加入了手机和平板的横屏显示\n3. 加入本地音乐功能\n4. 加入了 MV 板块\n\n修复：更新窗口在更新说明较长时，底部按钮显示不全\n\n直接覆盖安装即可，数据全部保留，不要卸载旧版。\n建议使用浏览器更新，如遇失败可多次重试",
   "downloadUrls": [
-    "https://ghproxy.net/https://github.com/aniface-satar/xunyin/releases/download/v1.5.0/xunyin-native-v1.5.0-release.apk",
-    "https://ghfast.top/https://github.com/aniface-satar/xunyin/releases/download/v1.5.0/xunyin-native-v1.5.0-release.apk",
-    "https://gh-proxy.com/https://github.com/aniface-satar/xunyin/releases/download/v1.5.0/xunyin-native-v1.5.0-release.apk",
-    "https://github.com/aniface-satar/xunyin/releases/download/v1.5.0/xunyin-native-v1.5.0-release.apk"
+    "https://ghproxy.net/https://github.com/aniface-satar/xunyin/releases/download/v1.5.1/xunyin-native-v1.5.1-release.apk",
+    "https://ghfast.top/https://github.com/aniface-satar/xunyin/releases/download/v1.5.1/xunyin-native-v1.5.1-release.apk",
+    "https://gh-proxy.com/https://github.com/aniface-satar/xunyin/releases/download/v1.5.1/xunyin-native-v1.5.1-release.apk",
+    "https://github.com/aniface-satar/xunyin/releases/download/v1.5.1/xunyin-native-v1.5.1-release.apk"
   ],
   "history": [
+    {
+      "version": "1.5.1",
+      "desc": "本次更新内容\n\n1. 优化了推荐算法\n2. 加入了手机和平板的横屏显示\n3. 加入本地音乐功能\n4. 加入了 MV 板块\n\n修复：更新窗口在更新说明较长时，底部按钮显示不全\n\n直接覆盖安装即可，数据全部保留，不要卸载旧版。\n建议使用浏览器更新，如遇失败可多次重试"
+    },
     {
       "version": "1.5.0",
       "desc": "本次更新内容\n\n1. 优化了推荐算法\n2. 加入了手机和平板的横屏显示\n3. 加入本地音乐功能\n4. 加入了 MV 板块\n\n更改：音乐下载查看放到了本地音乐页右上角\n\n直接覆盖安装即可，数据全部保留，不要卸载旧版。\n建议使用浏览器更新，如遇失败可多次重试"
