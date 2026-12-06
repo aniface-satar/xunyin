@@ -1,10 +1,49 @@
 <p align="center">
-  <img width="160" src="doc/images/icon.png" alt="寻音">
+  <img width="120" src="doc/images/icon.png" alt="寻音">
 </p>
 
 <h1 align="center">寻音</h1>
 
 <p align="center">基于 LX Music 移动版的界面重构版</p>
+
+<p align="center">
+  <a href="https://github.com/aniface-satar/xunyin/releases/latest"><img alt="release" src="https://img.shields.io/github/v/release/aniface-satar/xunyin?label=release&color=4C8DF6"></a>
+  <img alt="platform" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white">
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white">
+  <img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white">
+  <img alt="license" src="https://img.shields.io/github/license/aniface-satar/xunyin">
+</p>
+
+<p align="center">
+  <img src="doc/images/screenshots/player.jpg" alt="竖屏播控页" height="360">
+  <img src="doc/images/screenshots/discover.jpg" alt="发现页" height="360">
+  <img src="doc/images/screenshots/liked.jpg" alt="我喜欢" height="360">
+</p>
+
+<p align="center">
+  <img src="doc/images/screenshots/player-wide.jpg" alt="平板横屏播控页" width="430">
+  <img src="doc/images/screenshots/player-wide-lyrics.jpg" alt="平板横屏歌词页" width="430">
+</p>
+
+<p align="center"><sub>竖屏播控 · 发现页 · 我喜欢 ｜ 平板横屏播控 · 横屏歌词</sub></p>
+
+## 功能特性
+
+- **多源音源**：酷我、酷狗、咪咕、QQ、网易、B 站等来源统一搜索与播放，支持自定义源与内置源切换。
+- **本地音乐**：扫描手机本地曲库，与在线歌曲放进同一套播放队列。
+- **个性电台**：按听歌记录推荐，另有新歌速递、推荐歌单。
+- **逐字歌词**：在线歌词按字高亮，可长按选句复制或生成歌词海报。
+- **MV**：B 站 MV 板块，能直接播视频画面。
+- **自定义背景**：任意图片做背景，可调柔光与模糊，每张图独立记忆设置。
+- **下载与分享**：按音质下载、可暂停继续；播放页可生成歌曲卡片分享。
+- **两套布局**：手机竖屏与平板横屏各自优化，播控页为毛玻璃样式。
+
+## 下载
+
+- 最新版本：[Releases](https://github.com/aniface-satar/xunyin/releases/latest)
+- 安装包型号：`xunyin-native-<版本>-release.apk`，要求 Android 8.0 及以上。
+- **覆盖安装即可**，歌单、收藏和设置都会保留，不要卸载旧版再装。
+- 应用内会自动检查更新；更新失败时用浏览器重新下载安装包。
 
 ## 项目定位
 
@@ -30,9 +69,10 @@ LX Music 中导出的歌单可以直接导入到寻音。换句话说，从 LX M
 
 ## 平台
 
-- Android 5 及以上
+- Android 8.0（API 26）及以上
+- 手机竖屏、平板横屏两套界面布局
 
-技术栈主要来自原项目，包括 React Native、Redux 和原项目提供的播放与数据处理内核。
+自 1.4.0 起，界面与播放链路为 Kotlin + Jetpack Compose 原生实现；歌单数据、自定义源和备份格式继续沿用上游。
 
 ## 来源与致谢
 
