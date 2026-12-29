@@ -1,14 +1,18 @@
 {
     "schemaVersion":  1,
-    "version":  "1.5.2",
-    "desc":  "寻音 1.5.2 来了。\n\n1. 播放更省心：取链失败立即换源/换歌并提示，连续失败自动暂停\n2. 新增「歌词偏移」：50ms 步进微调，全端同步\n3. 内置音源增至 7 个新源，默认源切换为 fish_music\n4. 设置页改版：M3E 卡片 + 搜索入口；本地音乐支持搜索\n5. 修复 QQ 音乐偶尔播不出来、起播慢、深浅模式切换重建界面等问题\n\n直接覆盖安装，别卸载。",
+    "version":  "1.5.3",
+    "desc":  "寻音 1.5.3 来了。\n\n1. 车机模式改版：顶部导航与独立播控页，接入车机媒体浏览\n2. 新增音效页：十段均衡器与多款音效；播控页按钮支持自定义\n3. 播控页新增「详情」页，分享卡新增预设 2\n4. 歌单卡片流、歌曲置顶、本地音乐选文件夹扫描与标签编辑\n5. 精简推荐与电台模块，安装包更小；修复换源无声、误报暂停等问题",
     "downloadUrls":  [
-                         "https://ghproxy.net/https://github.com/aniface-satar/xunyin/releases/download/v1.5.2/xunyin-native-v1.5.2-release.apk",
-                         "https://ghfast.top/https://github.com/aniface-satar/xunyin/releases/download/v1.5.2/xunyin-native-v1.5.2-release.apk",
-                         "https://gh-proxy.com/https://github.com/aniface-satar/xunyin/releases/download/v1.5.2/xunyin-native-v1.5.2-release.apk",
-                         "https://github.com/aniface-satar/xunyin/releases/download/v1.5.2/xunyin-native-v1.5.2-release.apk"
+                         "https://ghproxy.net/https://github.com/aniface-satar/xunyin/releases/download/v1.5.3/xunyin-native-v1.5.3-release.apk",
+                         "https://ghfast.top/https://github.com/aniface-satar/xunyin/releases/download/v1.5.3/xunyin-native-v1.5.3-release.apk",
+                         "https://gh-proxy.com/https://github.com/aniface-satar/xunyin/releases/download/v1.5.3/xunyin-native-v1.5.3-release.apk",
+                         "https://github.com/aniface-satar/xunyin/releases/download/v1.5.3/xunyin-native-v1.5.3-release.apk"
                      ],
     "history":  [
+                    {
+                        "version":  "1.5.3",
+                        "desc":  "寻音 1.5.3 来了。\n\n1. 车机模式改版：顶部导航与独立播控页，接入车机媒体浏览\n2. 新增音效页：十段均衡器与多款音效；播控页按钮支持自定义\n3. 播控页新增「详情」页，分享卡新增预设 2\n4. 歌单卡片流、歌曲置顶、本地音乐选文件夹扫描与标签编辑\n5. 精简推荐与电台模块，安装包更小；修复换源无声、误报暂停等问题"
+                    },
                     {
                         "version":  "1.5.2",
                         "desc":  "寻音 1.5.2 来了。\n\n1. 播放更省心：取链失败立即换源/换歌并提示，连续失败自动暂停\n2. 新增「歌词偏移」：50ms 步进微调，全端同步\n3. 内置音源增至 7 个新源，默认源切换为 fish_music\n4. 设置页改版：M3E 卡片 + 搜索入口；本地音乐支持搜索\n5. 修复 QQ 音乐偶尔播不出来、起播慢、深浅模式切换重建界面等问题\n\n直接覆盖安装，别卸载。"
